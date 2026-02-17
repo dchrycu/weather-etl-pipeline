@@ -49,12 +49,6 @@ dashboards/
 3. Run:
    python src/main.py
 
-## Dashboard
-
-![Overview](dashboards/dashboard_overview.png)
-
-![City filter](dashboards/dashboard_city_filter.png)
-
 
 ## What I learned
 - how to work with APIs
